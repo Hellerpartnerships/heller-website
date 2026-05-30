@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-hp-blue: #4A6274;
+  --color-hp-bg: #F5F3EF;
+  --color-hp-text: #2C2C2C;
+  --color-hp-muted: #6B7280;
+  --color-hp-accent: #E8E4DE;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-playfair);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F5F3EF;
+  color: #2C2C2C;
+}
