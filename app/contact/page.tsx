@@ -37,7 +37,7 @@ export default function ContactPage() {
       <section className="py-20 px-6">
         <div className="max-w-2xl mx-auto text-center">
           <h1 className="font-serif text-5xl md:text-6xl font-bold text-hp-text mb-6 leading-tight">
-            Let&apos;s Find Out If I&apos;m a Fit
+            Let&apos;s Find Out If We&apos;re a Fit
           </h1>
           <p className="text-hp-muted text-lg mb-10">
             Book a discovery call or send a message below.

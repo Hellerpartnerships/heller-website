@@ -60,7 +60,7 @@ const testimonials = [
     quote:
       "David is one of the best Affiliate Managers I've ever worked with. His superpower is building relationships — probably the #1 skill when it comes to running a 7-figure Affiliate Program. He brought energy and a run-through-walls, whatever-it-takes mindset to our business.",
     author: "Matt Duffett",
-    title: "Chief Marketing Officer @ pclub.io",
+    title: "Senior Vice President, Growth, NeuroGym",
   },
   {
     quote:
@@ -262,7 +262,7 @@ export default function HomePage() {
           </h2>
           <p className="text-white/75 text-base leading-relaxed mb-10 max-w-2xl mx-auto">
             Whether you&apos;re a coach, entrepreneur, or offer owner — let&apos;s
-            find out if I&apos;m a fit. In one discovery conversation, I&apos;ll
+            find out if we&apos;re a fit. In one discovery conversation, we&apos;ll
             map your current offer and growth goals, identify your
             highest-leverage partnership opportunities, and outline a clear path
             to launching or scaling your affiliate and JV program.

@@ -2,7 +2,7 @@ const servicesList = [
   {
     number: "01",
     title: "Affiliate Program Strategy & Buildout",
-    tagline: "I Design Affiliate Ecosystems That Are Built to Scale — Not Just Launch.",
+    tagline: "We Design Affiliate Ecosystems That Are Built to Scale — Not Just Launch.",
     items: [
       "Offer structuring (pricing, commissions, attribution models)",
       "Funnel strategy alignment (lead magnets → conversion events → backend)",
@@ -15,7 +15,7 @@ const servicesList = [
   {
     number: "02",
     title: "Affiliate & JV Partner Recruitment",
-    tagline: "I Don't Just Recruit Affiliates — I Bring In Partners Who Can Actually Drive Revenue.",
+    tagline: "We Don't Just Recruit Affiliates — We Bring In Partners Who Can Actually Drive Revenue.",
     items: [
       "Identify and source aligned partners (affiliates, JV partners, influencers, speakers, podcasters)",
       "Warm and cold outreach via email, DMs, and network leverage",
@@ -27,7 +27,7 @@ const servicesList = [
   {
     number: "03",
     title: "Launch Management",
-    tagline: "I Turn Launches Into Coordinated Revenue Events Driven by Aligned Partners.",
+    tagline: "We Turn Launches Into Coordinated Revenue Events Driven by Aligned Partners.",
     items: [
       "Full affiliate launch strategy (pre-launch, launch, post-launch)",
       "Promo calendar creation and timeline management",
@@ -44,7 +44,7 @@ const splitServices = [
   {
     number: "04",
     title: "Partner Activation & Copy Strategy",
-    tagline: "Most Affiliates Sign Up. Mine Actually Promote.",
+    tagline: "Most Affiliates Sign Up. Ours Actually Promote.",
     columns: [
       {
         heading: "Activation",
@@ -142,7 +142,7 @@ export default function ServicesPage() {
               A Full-Suite Partnership Growth Operation — Done For You
             </h1>
             <p className="text-hp-muted text-lg leading-relaxed">
-              I handle every layer of your affiliate and JV program so you can
+              We handle every layer of your affiliate and JV program so you can
               focus on what you do best.
             </p>
           </div>

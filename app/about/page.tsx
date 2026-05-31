@@ -1,8 +1,8 @@
 const differentiators = [
-  "Deep expertise across coaching, entrepreneurship, and the digital offer space",
-  "Direct response knowledge — I understand copy, conversion, and what actually gets partners to promote",
-  "A relationship-first philosophy — I build partnerships on trust, not transactions",
-  "Full-stack capabilities: from high-level strategy down to tracking pixels and swipe files",
+  "Deep expertise across coaching, entrepreneurship, personal development, and the digital offer space",
+  "Direct response knowledge — We understand copy, conversion, and what actually gets partners to promote",
+  "A relationship-first philosophy — We build partnerships on trust, not transactions",
+  "End-to-end capabilities: from high-level strategy down to tracking, copy, and swipe files",
   "A track record of building affiliate programs and JV ecosystems that generate consistent, repeatable revenue",
 ];
 
@@ -18,7 +18,7 @@ const testimonials = [
     quote:
       "David is one of the best Affiliate Managers I've ever worked with. His superpower is building relationships — probably the #1 skill when it comes to running a 7-figure Affiliate Program. He brought energy and a run-through-walls, whatever-it-takes mindset to our business.",
     author: "Matt Duffett",
-    title: "Chief Marketing Officer @ pclub.io",
+    title: "Senior Vice President, Growth, NeuroGym",
   },
   {
     quote:
@@ -44,7 +44,7 @@ export default function AboutPage() {
               high-performing programs.
             </p>
             <p className="text-hp-muted text-base leading-relaxed">
-              I develop and manage affiliate, JV, podcast, and influencer
+              We develop and manage affiliate, JV, podcast, and influencer
               partnerships that drive measurable growth, strengthen
               relationships, and expand brand reach.
             </p>
@@ -57,7 +57,7 @@ export default function AboutPage() {
         <div className="max-w-6xl mx-auto">
           <div className="max-w-3xl">
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-hp-text mb-12 leading-tight">
-              Why David Heller
+              Why Heller Partnerships
             </h2>
             <div className="space-y-8">
               {differentiators.map((item, i) => (
@@ -112,7 +112,7 @@ export default function AboutPage() {
           </h2>
           <p className="text-white/75 text-base mb-10 leading-relaxed">
             Book a discovery call and let&apos;s talk about your offer, your
-            goals, and whether I&apos;m a fit.
+            goals, and whether we&apos;re a fit.
           </p>
           <a
             href="https://calendly.com/david-hellerpartnerships/30min"
